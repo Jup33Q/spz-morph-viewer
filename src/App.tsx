@@ -26,6 +26,9 @@ const MODELS = [
   { name: 'Splat 02', url: 'splats/ComfyUI_00002.spz' },
   { name: 'Splat 03', url: 'splats/ComfyUI_00003.spz' },
   { name: 'Splat 04', url: 'splats/ComfyUI_00004.spz' },
+  { name: 'Splat 05', url: 'splats/ComfyUI_00005.spz' },
+  { name: 'Splat 06', url: 'splats/ComfyUI_00006.spz' },
+  { name: 'Splat 07', url: 'splats/ComfyUI_00007.spz' },
 ];
 
 const INITIAL_STATE: ViewerState = {

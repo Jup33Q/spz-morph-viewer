@@ -4,10 +4,11 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
+    "dev": "node scripts/sync-splats.mjs && vite",
     "build": "tsc -b && vite build",
     "preview": "vite preview",
-    "test:decode": "tsx scripts/test-decode.ts"
+    "test:decode": "tsx scripts/test-decode.ts",
+    "sync:splats": "node scripts/sync-splats.mjs"
   },
   "dependencies": {
     "react": "^19.1.0",
