@@ -1,0 +1,7 @@
+node_modules
+dist
+*.local
+
+# point cloud data (too large for git; keep locally)
+*.spz
+public/splats/
