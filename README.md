@@ -1,4 +1,10 @@
-# spz-morph-viewer
+```text
+                                        ██               █▀
+▄██▄ ███▄ ████      ████ ▄██▄  ███ ▄███ ████       █ ▄█ ██   ▄▀█▄▄█  █ ▄██▄ ▄███
+▀█▄▄ █  █  ▄▀  ▀▀▀▀ ████ ██ █  █   ██ ████ ██ ▀▀▀  █▄█   █   █▄██ ████ ████ ██
+█▄█▀ ████ ██▄▄      ████ ▀█▄█  █   ██▄█ ██ █▀      ▀█▀  ▄██  █▄█▀ █▀█▀ █▄█▀ ██
+     █                             ██
+```
 
 A web viewer for [Niantic SPZ](https://github.com/nianticlabs/spz) Gaussian splat
 point clouds, with smooth morph transitions between models. Built with
